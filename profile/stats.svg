@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Panionk's GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 974, Total Commits  (last year) : 2142, Total PRs: 357, Total Issues: 195, Contributed to (last year): 12</desc>
+        <desc id="descId">Total Stars Earned: 974, Total Commits  (last year) : 2151, Total PRs: 367, Total Issues: 198, Contributed to (last year): 15</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 9.495575452982068;
+        stroke-dashoffset: 9.427687976840657;
       }
     }
   
@@ -177,7 +177,7 @@
         x="219.01"
         y="12.5"
         data-testid="commits"
-      >2.1k</text>
+      >2.2k</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -192,7 +192,7 @@
         x="219.01"
         y="12.5"
         data-testid="prs"
-      >357</text>
+      >367</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -207,7 +207,7 @@
         x="219.01"
         y="12.5"
         data-testid="issues"
-      >195</text>
+      >198</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
@@ -222,7 +222,7 @@
         x="219.01"
         y="12.5"
         data-testid="contribs"
-      >12</text>
+      >15</text>
     </g>
   </g>
     </svg>
